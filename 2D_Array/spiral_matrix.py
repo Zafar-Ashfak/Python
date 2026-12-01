@@ -1,5 +1,5 @@
-def generate_spiral(n):
-    """Generate an n x n matrix filled with 1..n^2 in clockwise spiral order."""
+def generate_spiral(n : int):
+    """Generate an n x n matrix filled with 1.n^2 in clockwise spiral order."""
     matrix = [[0] * n for _ in range(n)]
     top, bottom, left, right = 0, n - 1, 0, n - 1
     num = 1
